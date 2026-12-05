@@ -1,0 +1,9 @@
+# Metronic's visual assets are third-party foundations, not authored application code.
+# GitHub Linguist should exclude them when calculating this repository's languages.
+src/_metronic/** linguist-vendored
+
+# The single Vite HTML entry point is infrastructure; the application is authored in TypeScript.
+index.html linguist-detectable=false
+
+# Keep the walkthrough classified as binary media.
+docs/media/*.webm binary

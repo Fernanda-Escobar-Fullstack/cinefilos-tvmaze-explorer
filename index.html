@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#090b11" />
+  <meta name="description" content="Discover shows, explore the TVmaze catalog, and save your favorites with Cinefilos." />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,400,500,600,700,800" />
+  <title>Cinefilos | TV Show Catalog</title>
+  <link rel="stylesheet" id="layout-styles-anchor" href="/splash-screen.css" />
+</head>
+<body id="kt_body" class="page-loading">
+  <noscript>Enable JavaScript to use Cinefilos.</noscript>
+  <script>
+    // Follow the selected appearance without exposing implementation to the UI.
+    let themeMode = localStorage.getItem('kt_theme_mode_value') || 'system'
+    if (themeMode === 'system') {
+      themeMode = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+    }
+    document.documentElement.setAttribute('data-bs-theme', themeMode)
+  </script>
+  <div id="root"></div>
+  <div id="splash-screen" class="splash-screen">
+    <div class="loader-wrapper">
+      <span class="loader"></span>
+      <span class="loading-text">Loading Cinefilos...</span>
+    </div>
+  </div>
+  <div id="root-modals"></div>
+  <script type="module" src="/src/main.tsx"></script>
+</body>
+</html>
