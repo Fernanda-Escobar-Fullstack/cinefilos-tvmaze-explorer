@@ -5,7 +5,7 @@ I built **Cinefilos** as a responsive TV-show discovery experience powered by th
 ## Live project
 
 - **Live application:** [cinefilos-tv-catalog.netlify.app](https://cinefilos-tv-catalog.netlify.app/shows)
-- **GitHub repository:** [Fernanda-Escobar-Fullstack/cinefilos-tv-catalog](https://github.com/Fernanda-Escobar-Fullstack/cinefilos-tv-catalog)
+- **GitHub repository:** [Fernanda-Escobar-Fullstack/cinefilos-tvmaze-explorer](https://github.com/Fernanda-Escobar-Fullstack/cinefilos-tvmaze-explorer)
 
 The application is deployed on Netlify as a production Vite build. I configured an SPA rewrite so direct navigation and page refreshes continue to work on routes such as `/shows`, `/shows/favorites`, and `/auth/login`.
 
@@ -74,8 +74,8 @@ npm --version
 ### Installation
 
 ```bash
-git clone https://github.com/Fernanda-Escobar-Fullstack/cinefilos-tv-catalog.git
-cd cinefilos-tv-catalog
+git clone https://github.com/Fernanda-Escobar-Fullstack/cinefilos-tvmaze-explorer.git
+cd cinefilos-tvmaze-explorer
 npm install
 ```
 
@@ -147,6 +147,8 @@ This makes the feature understandable as a real viewing option instead of presen
 
 ```text
 react-demo/
+├── .agents/
+│   └── skills/                   # Experimental Spanish Codex workflows
 ├── docs/
 │   └── media/                    # Walkthrough video and README preview
 ├── public/                       # Static public assets
@@ -169,6 +171,20 @@ react-demo/
 ├── package.json
 └── vite.config.ts
 ```
+
+## Experimental AI-assisted workflow
+
+I also used this project to explore a repository-local skills workflow with **OpenAI Codex**. The two Spanish skills in [`.agents/skills`](.agents/skills) document repeatable instructions for the first academic stages of the project: cleaning the Metronic foundation and assembling the initial public landing page.
+
+These files are process documentation, not runtime dependencies. They do not execute in the browser, alter the production build, or replace the application's current implementation. The final product goes substantially beyond those early exercises with a typed TVmaze client, real catalog and search data, favorites, show details, alternate DVD episode orders, authentication behavior, responsive design, error states, documentation, and deployment.
+
+I kept the skills in Spanish because they capture the original learning context. Experimenting with them helped me understand how a coding assistant can follow scoped, reusable instructions and how explicit constraints make an AI-assisted workflow easier to review. I remained responsible for the product decisions, implementation, validation, and final delivery.
+
+## Project provenance
+
+I started from a Metronic React foundation supplied in the academic environment. I transformed that foundation into Cinefilos by designing and implementing the application flow, TVmaze integration, typed models, catalog experience, favorites, alternate-order feature, local authentication simulation, responsive interface, documentation, and deployment.
+
+The repository history for this final version represents my work as **María Fernanda Escobar Zambrana**. The starting template and AI-assisted experiments are acknowledged here for transparency; neither should be interpreted as the author of my final implementation.
 
 ## Quality checks
 
